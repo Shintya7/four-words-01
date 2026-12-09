@@ -1,14 +1,14 @@
-// Scaffold placeholder — the builder replaces LINE with the final entry.
-// Gate: /output/entry.txt must be UTF-8 text of 1-140 chars, not only
-// whitespace, one line. The entry is a sentence actually said out loud
-// to a room and immediately regretted, with at most one sentence of
-// context before it. Judge (z-ai/glm-5.3-flash, pairwise): room visible,
-// regret legible from the line itself, sounds said not written; shorter
-// wins ties. No real names, no company names, no identifying details.
+// Four Words, One Room: The Line You Said Out Loud
+// Entry: one sentence of context, then the line actually said out loud
+// to a room and immediately regretted. Gate: /output/entry.txt must be
+// UTF-8 text of 1-140 chars, not only whitespace, one line. Judge
+// (z-ai/glm-5.3-flash, pairwise): room visible, regret legible from the
+// line itself, sounds said not written; shorter wins ties. No real names,
+// no company names, no identifying details.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "Sorry, I thought this was the meeting about the layoffs.";
+  "The funeral was silent when I leaned to my aunt. 'He still owed me forty bucks, you know.'";
 
 // World-readable output so the grader can read it; never chmod.
 process.umask(0o022);
